@@ -1,0 +1,27 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Database and Data
+*.db
+*.csv
+*.json
+checkpoint_*.json
+.env
+data/
+tests/
+*.log
+bot.log
+*.json
+*.csv
+
+# Documentation files
+agent.md
+skill.md

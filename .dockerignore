@@ -1,0 +1,15 @@
+.venv/
+.git/
+__pycache__/
+*.pyc
+*.db
+*.csv
+*.json
+*.log
+.env
+tests/
+.gitignore
+.dockerignore
+README.md
+.python-version
+bot.log*
